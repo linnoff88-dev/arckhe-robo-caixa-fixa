@@ -18,7 +18,7 @@ Avatar enviado no estúdio em16/11, id05ac8a010da746e2b1df47436697f5d0; geraçê
 ## Vídeo concluído — 16/11/2026
 
 - YouTube lives6 (ARCKHÉ Robot): https://www.youtube.com/watch?v=BEY94Ag9BWk ; público, capa aplicada. Recibo: `/home/nmaldaner/projetos/output/robo-caixa-fixa-video-20261116/producao/yt-publicacao.log`.
-- Release: https://github.com/linnoff88-dev/robo-caixa-fixa/releases/tag/video-v1.0.0 ; assets robo-caixa-fixa.mp4 e robo-caixa-fixa.srt.
+- Release: https://github.com/linnoff88-dev/arckhe-robo-caixa-fixa/releases/tag/video-v1.0.0 ; assets robo-caixa-fixa.mp4 e robo-caixa-fixa.srt.
 - QA: 132,181s, 1920×1080, 25fps, 81 cues; decode sem erro; −18,9LUFS, pico−3,5dBFS; strict/check/snapshots aprovados.
 - YouTube sem escopo youtube.force-ssl para SRT separado; legenda embutida e SRT de download preservados.
 - Integraçêo: player PT nos três guias, aviso EN/ES traduzido pelo ARCKHÉ-traduz, READMEs com link. Conferência local 3 idiomas × desktop/mobile sem overflow.
