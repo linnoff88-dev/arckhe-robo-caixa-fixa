@@ -1,6 +1,6 @@
 # Robô caixa fixa
 
-[![Robô caixa fixa](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Robô caixa fixa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Anyone who wants a desktop robot often runs into the mechanical side: servos, ge
 
 ## Guide and downloads
 
-**https://linnoff88-dev.github.io/arckhe-/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/en/**
 
 The guide includes the STL files, a ZIP package, a 3D assembly, checks, and slicing instructions for the A1. Start with the cradle. The files are for study and have not yet been physically validated; there is no G-code or validated 3MF profile.
 

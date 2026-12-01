@@ -25,4 +25,4 @@ Protótipo: sem impressêo, fatiamento, acústica, resistência ou estabilidade 
 Este pacote nêo contém G-code nem perfil 3MF validado. Nêo precisa de Python para abrir os STL. Software de rosto/conversa por IA nêo está incluído.
 
 GUIA COMPLETO
-https://linnoff88-dev.github.io/arckhe-/guia/
+https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/

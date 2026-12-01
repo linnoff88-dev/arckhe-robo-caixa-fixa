@@ -1,8 +1,8 @@
 # Publicaçêo — 16/11/2026
 
-- Guia PT: https://linnoff88-dev.github.io/arckhe-/guia/
-- EN: https://linnoff88-dev.github.io/arckhe-/guia/en/
-- ES: https://linnoff88-dev.github.io/arckhe-/guia/es/
+- Guia PT: https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/
+- EN: https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/en/
+- ES: https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/es/
 - Downloads de STL e ZIP responderam 200 e foram comparados byte a byte com os arquivos locais.
 - GitHub Pages: Actions 43949345490 concluída com sucesso; commit 0fd6389.
 - Portal: push 3e625ca em NeiMaldaner/portal; 13 testes passaram, build Next e tsc concluídos. Entrada em Projetos e no feed, traduções EN/ES.
