@@ -7,7 +7,7 @@
 - GitHub Pages: Actions 43949345490 concluída com sucesso; commit 0fd6389.
 - Portal: push 3e625ca em NeiMaldaner/portal; 13 testes passaram, build Next e tsc concluídos. Entrada em Projetos e no feed, traduções EN/ES.
 - Buscas: push 334331b em linnoff88-dev/ARCKHÉbuscas; 450 projetos, nenhum removido.
-- PRO: push c40cd75 em linnoff88-dev/ARCKHÉpro; base com 19729 itens, 1 novo e nenhum removido; 41 testes passaram; novo item classificado em robotica-ia-fisica.
+- PRO: push c40cd75 em linnoff88-dev/ARCKHÉ AI; base com 19729 itens, 1 novo e nenhum removido; 41 testes passaram; novo item classificado em robotica-ia-fisica.
 - ARCKHÉ.ROBOT: https://t.me/c/2412734678/3027 ; MENU atualizado, mensagem 3041. Tópico e MENU lidos de volta. Skill postar-telegram aplicada.
 - Vídeo pedido para lives6: em produçêo, ainda sem URL. Pasta local ~/projetos/output/robo-caixa-fixa-video-20261116/. Roteiro revisado para público de impressora A1, nota 9; avatar pelo estúdio HeyGen, API só leitura/download, conforme autorizaçêo permanente.
 
