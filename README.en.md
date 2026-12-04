@@ -1,6 +1,6 @@
 # Robô caixa fixa
 
-[![Robô caixa fixa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/en/)
+[![Robô caixa fixa](https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/)](https://linnoff88-dev.github.io/arckhe-robo-caixa-fixa/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
